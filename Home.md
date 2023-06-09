@@ -9,7 +9,7 @@
 
 [SAS Cloud Analytic Services: Getting Started with CASL](https://go.documentation.sas.com/doc/en/pgmsascdc/v_039/proccas/titlepage.htm)
 
-
+[CASL Programmer's Guide](https://go.documentation.sas.com/doc/en/pgmsascdc/v_039/caslpg/titlepage.htm)
 
 
 
